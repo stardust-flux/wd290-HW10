@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Rock Paper Scissors</title>
+    <link rel="stylesheet" href="css/styles.css" />
+    <script src="js/script.js" defer></script>
+  </head>
+  <body>
+    <main class="container">
+		<section class="subcontainer">
+		<img src="images/Screenshot 2026-03-24 at 10.24.40 AM.png" alt="title image" style="width:400px">
+      <h1>Rock • Paper • Scissors</h1>
+      <p class="subtitle">You vs. the Machine! <br> Make your choice. <br><br><br></p>
+			<p>(Use the console if it breaks.)<br></p>
+		</section>
+		
+      <section class="choices" aria-label="Player choices">
+        <button class="choice" data-choice="rock" type="button">Rock</button>
+        <button class="choice" data-choice="paper" type="button">Paper</button>
+        <button class="choice" data-choice="scissors" type="button">Scissors</button>
+      </section>
+
+      <section class="status" aria-live="polite">
+        <p>Player: <span id="playerChoice">—</span></p>
+        <p>Computer: <span id="computerChoice">—</span></p>
+        <p id="result">Make your choice.</p>
+      </section>
+
+		<section class="scoreboard" aria-label="Scoreboard">
+			<h2>The Score</h2>
+			<img src="images/Untitled-1.png" alt="Avatar" style="width:100%">
+  <p>Games: <span id="games">0</span></p>
+  <p>Player wins: <span id="playerWins">0</span></p>
+  <p>Computer wins: <span id="computerWins">0</span></p>
+  <p>Ties: <span id="ties">0</span></p>
+</section>
+		
+    </main>
+  </body>
+</html>
